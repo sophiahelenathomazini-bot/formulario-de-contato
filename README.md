@@ -1,4 +1,4 @@
-# Formulário de Contato – Node.js
+# Formulário de Contato
 
 *Requisitos*
 
